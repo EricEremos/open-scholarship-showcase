@@ -2,9 +2,9 @@
 
 ![A red path winds through an ink landscape on the Open Scholarship poster, which reads “Leave a way to follow.”](https://raw.githubusercontent.com/EricEremos/EricEremos/main/work/open-scholarship/cover.jpg)
 
-I explored five poster directions for an open scholarship brief at HKUST. In the version shown here, a red trail through a mountain range gives readers a path from a published claim back to the evidence behind it.
+How do you show someone tracing a published claim back to its evidence from across a room? In the poster above, I drew that journey as a red trail through a mountain range.
 
-I tried cut paper, type and photography to see how each treatment could make the same research question visible from a distance.
+I explored five directions for the HKUST open scholarship brief, including cut paper, typography and photography. I used the same question to judge each one at a distance. Can you see the connection between the claim and its source?
 
 ---
 
